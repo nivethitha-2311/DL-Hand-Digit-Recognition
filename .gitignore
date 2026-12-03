@@ -1,0 +1,8 @@
+# Ignore VR folder
+VR/
+
+# Ignore MLflow database
+mlflow.db
+
+# Ignore model explainability code
+model_explainability_code.py
